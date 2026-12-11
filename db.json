@@ -1,0 +1,584 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Canon EOS R6 Mark II",
+      "brand": "Canon",
+      "category": "Mirrorless",
+      "price": 189999,
+      "image": "/images/canon-r6.jpg",
+      "description": "Professional full-frame mirrorless camera.",
+      "stock": 21,
+      "rating": 4.8
+    },
+    {
+      "id": "2",
+      "name": "Sony Alpha A7 IV",
+      "brand": "Sony",
+      "category": "Mirrorless",
+      "price": 214999,
+      "image": "/images/sony-a7.jpg",
+      "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+      "description": "High-performance full-frame camera.",
+      "stock": 2,
+      "rating": 4.9
+    },
+    {
+      "id": "3",
+      "name": "Nikon D7500",
+      "brand": "Nikon",
+      "category": "DSLR",
+      "price": 89999,
+      "image": "/images/nikon-d7500.jpg",
+      "description": "Advanced DSLR camera for photography.",
+      "stock": 10,
+      "rating": 4.7
+    },
+    {
+      "id": "4",
+      "name": "Canon EOS R5",
+      "brand": "Canon",
+      "category": "Mirrorless",
+      "price": 289999,
+      "image": "/images/Canon EOS R5.jpg",
+      "description": "Professional Canon mirrorless camera.",
+      "stock": 7,
+      "rating": 4.8
+    },
+    {
+      "id": "5",
+      "name": "Sony A7 IV",
+      "brand": "Sony",
+      "category": "Mirrorless",
+      "price": 219999,
+      "image": "/images/Sony A7 IV.jpg",
+      "description": "Advanced Sony mirrorless camera.",
+      "stock": 2,
+      "rating": 4.7
+    },
+    {
+      "id": "6",
+      "name": "Nikon D850",
+      "brand": "Nikon",
+      "category": "DSLR",
+      "price": 199999,
+      "image": "/images/Nikon D850.jpg",
+      "description": "High resolution Nikon DSLR camera.",
+      "stock": 5,
+      "rating": 4.6
+    }
+  ],
+  "users": [
+    {
+      "name": "Lakshmi",
+      "email": "lakshmi@mam",
+      "password": "1234",
+      "id": "0VTv5I5HLok"
+    },
+    {
+      "name": "Ajesh",
+      "email": "ajesh@123",
+      "password": "1234",
+      "id": "2h1O_RRTEf0"
+    },
+    {
+      "name": "jofina",
+      "email": "jofina@2244",
+      "password": "123",
+      "id": "VXSY3kL-Izk"
+    },
+    {
+      "name": "Ajesh",
+      "email": "ajesh@123",
+      "password": "1234",
+      "id": "eqWOPYGXGCM"
+    },
+    {
+      "name": "usdcj",
+      "email": "ajesh@123",
+      "password": "12345",
+      "id": "hjWYuPYW6sM"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "8848362",
+      "address": "hgyv",
+      "products": [
+        {
+          "id": "1",
+          "name": "Canon EOS R6 Mark II",
+          "brand": "Canon",
+          "category": "Mirrorless",
+          "price": 189999,
+          "image": "/images/canon-r6.jpg",
+          "description": "Professional full-frame mirrorless camera.",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 189999,
+      "status": "Pending",
+      "createdAt": "2026-12-07T13:35:43.331Z",
+      "id": "0BBpcLFE_k8"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "4564",
+      "address": "erwr",
+      "products": [
+        {
+          "id": "1",
+          "name": "Canon EOS R6 Mark II",
+          "brand": "Canon",
+          "category": "Mirrorless",
+          "price": 189999,
+          "image": "/images/canon-r6.jpg",
+          "description": "Professional full-frame mirrorless camera.",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 379998,
+      "status": "Pending",
+      "createdAt": "2026-12-07T13:50:22.533Z",
+      "id": "bL1WyOgOWH0"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "2343443df",
+      "address": "refe",
+      "products": [
+        {
+          "id": "3",
+          "name": "Nikon D7500",
+          "brand": "Nikon",
+          "category": "DSLR",
+          "price": 89999,
+          "image": "/images/nikon-d7500.jpg",
+          "description": "Advanced DSLR camera for photography.",
+          "stock": 12,
+          "rating": 4.7,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 89999,
+      "status": "Pending",
+      "createdAt": "2026-12-07T14:28:35.992Z",
+      "id": "MjC5Ojw-Tas"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "2343443df",
+      "address": "refe",
+      "products": [
+        {
+          "id": "4",
+          "name": "Canon EOS R5",
+          "brand": "Canon",
+          "category": "Mirrorless",
+          "price": 289999,
+          "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+          "description": "Professional Canon mirrorless camera.",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 579998,
+      "status": "Pending",
+      "createdAt": "2026-12-08T09:56:47.754Z",
+      "id": "NOW4J8cD9us"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "435545",
+      "address": "fgse",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 8,
+          "rating": 4.9,
+          "quantity": 8
+        }
+      ],
+      "totalAmount": 1719992,
+      "status": "Pending",
+      "createdAt": "2026-12-08T10:23:19.931Z",
+      "id": "EkWk-8jlx84"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "2342",
+      "address": "wed",
+      "products": [
+        {
+          "id": "3",
+          "name": "Nikon D7500",
+          "brand": "Nikon",
+          "category": "DSLR",
+          "price": 89999,
+          "image": "/images/nikon-d7500.jpg",
+          "description": "Advanced DSLR camera for photography.",
+          "stock": 12,
+          "rating": 4.7,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 89999,
+      "status": "Pending",
+      "createdAt": "2026-12-08T10:25:38.525Z",
+      "id": "UFwuckCEA8o"
+    },
+    {
+      "customerName": "jofina",
+      "email": "jofina@2244",
+      "phone": "3463476",
+      "address": "jSDCgusdc",
+      "products": [
+        {
+          "id": "4",
+          "name": "Canon EOS R5",
+          "brand": "Canon",
+          "category": "Mirrorless",
+          "price": 289999,
+          "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+          "description": "Professional Canon mirrorless camera.",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 3
+        }
+      ],
+      "totalAmount": 869997,
+      "status": "Pending",
+      "createdAt": "2026-12-08T11:50:08.702Z",
+      "id": "TAHM-U0ke7g"
+    },
+    {
+      "customerName": "jofina",
+      "email": "jofina@2244",
+      "phone": "234",
+      "address": "assd",
+      "products": [
+        {
+          "id": "1",
+          "name": "Canon EOS R6 Mark II",
+          "brand": "Canon",
+          "category": "Mirrorless",
+          "price": 189999,
+          "image": "/images/canon-r6.jpg",
+          "description": "Professional full-frame mirrorless camera.",
+          "stock": 10,
+          "rating": 4.8,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 189999,
+      "status": "Pending",
+      "createdAt": "2026-12-08T11:52:41.393Z",
+      "id": "zuAuWEemKso"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "6328476",
+      "address": "dfvk",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 16,
+          "rating": 4.9,
+          "quantity": 2
+        },
+        {
+          "id": "1",
+          "name": "Canon EOS R6 Mark II",
+          "brand": "Canon",
+          "category": "Mirrorless",
+          "price": 189999,
+          "image": "/images/canon-r6.jpg",
+          "description": "Professional full-frame mirrorless camera.",
+          "stock": 24,
+          "rating": 4.8,
+          "quantity": 3
+        }
+      ],
+      "totalAmount": 999995,
+      "status": "Pending",
+      "createdAt": "2026-12-09T04:05:05.407Z",
+      "id": "IysQIkAiUto"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "5654",
+      "address": "gsrtg",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 14,
+          "rating": 4.9,
+          "quantity": 3
+        }
+      ],
+      "totalAmount": 644997,
+      "status": "Pending",
+      "createdAt": "2026-12-09T05:18:58.867Z",
+      "id": "jC2IglrRwz8"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "35734",
+      "address": "sdcgu",
+      "products": [
+        {
+          "id": "5",
+          "name": "Sony A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 219999,
+          "image": "/images/Sony A7 IV.jpg",
+          "description": "Advanced Sony mirrorless camera.",
+          "stock": 8,
+          "rating": 4.7,
+          "quantity": 6
+        }
+      ],
+      "totalAmount": 1319994,
+      "status": "Pending",
+      "createdAt": "2026-12-09T05:30:17.490Z",
+      "id": "IgJpH9Xi9RM"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "6876",
+      "address": "fv",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 11,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 214999,
+      "status": "Pending",
+      "createdAt": "2026-12-09T15:09:01.139Z",
+      "id": "f4rrWJRiqvI"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "34",
+      "address": "erfs",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 10,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 214999,
+      "status": "Pending",
+      "createdAt": "2026-12-09T15:10:29.591Z",
+      "id": "dDyj_vw-f68"
+    },
+    {
+      "customerName": "shifana",
+      "email": "shifana@123",
+      "phone": "xcffdffv",
+      "address": "ffdsdfefff",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 9,
+          "rating": 4.9,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 429998,
+      "status": "Pending",
+      "createdAt": "2026-12-10T04:54:22.777Z",
+      "id": "7jhfWTRbszo"
+    },
+    {
+      "customerName": "Ajesh",
+      "email": "ajesh@123",
+      "phone": "455",
+      "address": "4vr",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 7,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 214999,
+      "status": "Pending",
+      "createdAt": "2026-12-10T09:26:52.552Z",
+      "id": "Oc846X53Rss"
+    },
+    {
+      "customerName": "Lakshmi",
+      "email": "lakshmi@mam",
+      "phone": "67",
+      "address": "hhfhfyu",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 6,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 214999,
+      "status": "Pending",
+      "createdAt": "2026-12-10T10:13:28.854Z",
+      "id": "HHQngNOx1l8"
+    },
+    {
+      "customerName": "Lakshmi",
+      "email": "lakshmi@mam",
+      "phone": "234234",
+      "address": "dsvsfgf",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 5,
+          "rating": 4.9,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 214999,
+      "status": "Pending",
+      "createdAt": "2026-12-10T10:14:25.646Z",
+      "id": "LMu_IX2Gb6Q"
+    },
+    {
+      "customerName": "Lakshmi",
+      "email": "lakshmi@mam",
+      "phone": "7687",
+      "address": "mnhjhjv",
+      "products": [
+        {
+          "id": "2",
+          "name": "Sony Alpha A7 IV",
+          "brand": "Sony",
+          "category": "Mirrorless",
+          "price": 214999,
+          "image": "/images/sony-a7.jpg",
+          "video": "YOUR_DIRECT_MP4_VIDEO_URL",
+          "description": "High-performance full-frame camera.",
+          "stock": 4,
+          "rating": 4.9,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 429998,
+      "status": "Pending",
+      "createdAt": "2026-12-10T10:15:50.878Z",
+      "id": "ZzBXSUwbB2A"
+    },
+    {
+      "customerName": "Lakshmi",
+      "email": "lakshmi@mam",
+      "phone": "6563",
+      "address": "dtfkbifu",
+      "products": [
+        {
+          "id": "3",
+          "name": "Nikon D7500",
+          "brand": "Nikon",
+          "category": "DSLR",
+          "price": 89999,
+          "image": "/images/nikon-d7500.jpg",
+          "description": "Advanced DSLR camera for photography.",
+          "stock": 11,
+          "rating": 4.7,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 89999,
+      "status": "Pending",
+      "createdAt": "2026-12-10T10:17:23.319Z",
+      "id": "xyMoMSpa9HQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
