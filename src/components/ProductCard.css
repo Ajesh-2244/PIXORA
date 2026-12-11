@@ -1,0 +1,132 @@
+
+/* PRODUCT CARD */
+
+.product-card {
+  width: 100%;
+  overflow: hidden;
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+  width: 100%;
+  height: 310px;
+  object-fit: contain;
+  display: block;
+  padding: 5px;
+  box-sizing: border-box;
+  background: radial-gradient(circle, #252525 0%, #111 75%);
+}
+
+/* PRODUCT INFORMATION */
+
+.product-info {
+  padding: 20px;
+  text-align: left;
+  background: #111;
+}
+
+.product-title {
+  text-decoration: none;
+  color: white;
+}
+
+.product-title h2 {
+  font-size: 20px;
+  margin: 10px 0;
+  color: white;
+}
+
+.product-info p {
+  color: #aaa;
+  margin: 8px 0;
+}
+
+.product-info h3 {
+  color: #d6a64f;
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+/* BUTTONS */
+
+.product-info button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #d6a64f;
+  color: #111;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-info button:hover:not(:disabled) {
+  background: #f0c66f;
+}
+
+/* WISHLIST BUTTON */
+
+.product-info .wishlist-btn {
+  background: transparent;
+  border: 1px solid #d6a64f;
+  color: #d6a64f;
+}
+
+.product-info .wishlist-btn:hover {
+  background: #d6a64f;
+  color: #111;
+}
+
+/* STOCK STATUS */
+
+.out-of-stock-badge {
+  display: inline-block;
+  background: #442020;
+  color: #ff7777;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.stock-available {
+  color: #65c987 !important;
+  font-size: 13px;
+}
+
+.product-info button:disabled {
+  background: #555 !important;
+  color: #aaa !important;
+  cursor: not-allowed !important;
+  opacity: 0.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .product-image {
+    height: 260px;
+  }
+
+  .product-info {
+    padding: 15px;
+  }
+
+  .product-title h2 {
+    font-size: 17px;
+  }
+}

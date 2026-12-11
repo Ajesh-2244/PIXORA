@@ -1,0 +1,398 @@
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: #080808;
+}
+
+
+/* =================================
+   PRODUCTS SECTION
+================================= */
+
+.products-section {
+  width: 100%;
+  padding: 30px 5% 80px;
+  background: #080808;
+}
+
+
+/* =================================
+   PROFESSIONAL COLLECTION HEADING
+================================= */
+
+.section-heading {
+  text-align: center;
+  max-width: 850px;
+  margin: 85px auto 50px;
+  padding: 0 20px;
+}
+
+.collection-label {
+  color: #d6a64f;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin-bottom: 18px;
+}
+
+.section-heading span {
+  display: block;
+  color: #a5a5a5;
+  font-size: 15px;
+  line-height: 1.8;
+  letter-spacing: 0.4px;
+}
+
+.heading-line {
+  width: 55px;
+  height: 3px;
+  background: #d6a64f;
+  margin: 28px auto 0;
+  border-radius: 5px;
+}
+
+
+/* =================================
+   SEARCH AND FILTER
+================================= */
+
+.product-filters {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+
+  width: 100%;
+  max-width: 1200px;
+  margin: 35px auto 45px;
+}
+
+.product-filters input,
+.product-filters select {
+  width: 100%;
+  min-width: 0;
+
+  background: #151515;
+  color: white;
+
+  border: 1px solid #333;
+  border-radius: 8px;
+
+  padding: 14px 16px;
+  font-size: 14px;
+
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.product-filters input:focus,
+.product-filters select:focus {
+  border-color: #d6a64f;
+  box-shadow: 0 0 0 2px rgba(214, 166, 79, 0.12);
+}
+
+.product-filters input::placeholder {
+  color: #888;
+}
+
+.product-filters select {
+  cursor: pointer;
+}
+
+.product-filters select option {
+  background: #151515;
+  color: white;
+}
+
+
+/* =================================
+   PRODUCTS GRID
+================================= */
+
+.products-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.no-products {
+  color: #aaa;
+  text-align: center;
+  padding: 60px 20px;
+  grid-column: 1 / -1;
+  font-size: 17px;
+}
+
+
+/* =================================
+   LOADING AND ERROR
+================================= */
+
+.products-section > h3 {
+  text-align: center;
+  color: #d6a64f;
+  margin: 30px auto;
+}
+
+
+/* =================================
+   PAGINATION
+================================= */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 55px auto 20px;
+}
+
+.pagination span {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.pagination button {
+  padding: 11px 22px;
+  background: #d6a64f;
+  color: #111;
+  border: 1px solid #d6a64f;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #f0c875;
+}
+
+.pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  width: 100%;
+  background: #111;
+  border-top: 1px solid #292929;
+
+  text-align: center;
+  padding: 45px 20px 30px;
+  margin-top: 60px;
+}
+
+.footer h2 {
+  color: #d6a64f;
+  font-size: 27px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.footer span {
+  color: #666;
+  font-size: 12px;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+  .products-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .product-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+
+  .products-section {
+    padding: 20px 4% 55px;
+  }
+
+  .section-heading {
+    margin: 55px auto 35px;
+    padding: 0 10px;
+  }
+
+  .collection-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+    line-height: 1.3;
+  }
+
+  .section-heading span {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .heading-line {
+    margin-top: 22px;
+  }
+
+  .product-filters {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 30px auto;
+  }
+
+  .product-filters input,
+  .product-filters select {
+    width: 100%;
+    padding: 13px;
+  }
+
+  .products-container {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .pagination {
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .pagination button {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  .footer {
+    padding: 35px 15px 25px;
+  }
+
+}
+
+/* PRODUCTS SECTION HEADING */
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 15px;
+  margin: 70px auto 55px;
+  padding: 20px;
+}
+
+.collection-label {
+  color: #d6a64f;
+  font-size: 13px;
+  letter-spacing: 7px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.section-heading h2 {
+  color: white;
+  font-size: 38px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.section-heading span {
+  color: #999;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.heading-line {
+  width: 55px;
+  height: 3px;
+  background: #d6a64f;
+  border-radius: 5px;
+  margin-top: 8px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .section-heading {
+    margin: 45px auto 35px;
+    gap: 12px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .collection-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+  }
+
+  .section-heading span {
+    font-size: 14px;
+  }
+}
+
